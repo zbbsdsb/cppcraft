@@ -26,10 +26,28 @@ vcpkg_installed/
 *~
 .DS_Store
 Thumbs.db
+hello_world.cpp
+test_compiler.cpp
 
 # IDE files
 .idea/
 .vscode/
+.trae/
+
+# Build scripts
+build.bat
+build.ps1
+build_simple.ps1
+build_with_devcmd.bat
+clean_vs_build.ps1
+convert_encoding.ps1
+debug_build.ps1
+debug_vs_build.ps1
+final_build.ps1
+fix_newlines.ps1
+remove_bom.ps1
+simple_build.bat
+simple_build.ps1
 *.sln
 *.vcxproj
 *.vcxproj.filters
