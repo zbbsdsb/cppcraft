@@ -1,0 +1,41 @@
+# Build artifacts
+build/
+*.exe
+*.lib
+*.dll
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.ilk
+*.suo
+*.user
+*.ipch
+*.vs/
+
+# Dependency directories
+.vcpkg/
+vcpkg_installed/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Log files
+*.log
+*.out
+*.err
